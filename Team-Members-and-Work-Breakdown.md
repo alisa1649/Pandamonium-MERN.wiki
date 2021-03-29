@@ -1,4 +1,4 @@
-## Group members: Lane Harris, Danny Ho, Alisa Cheadle, Yohan Oh
+Group members: Lane Harris, Danny Ho, Alisa Cheadle, Yohan Oh
 
 # W14D1
 Group will collaboratively complete backend user authentication, hosting on Heroku and location API 
