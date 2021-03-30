@@ -7,7 +7,7 @@
 * Forum homepage - shows list of posts
 * Navbar has logged in user's info
 
-# /post/:postId
+# /thread/:postId
 * Shows list of comments for post (thread)
 * Navbar has logged in user's info
 
